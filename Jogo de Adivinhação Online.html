@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="p"><button id="t">Tentar</button>
+<p id="r"></p>
+<script>
+let s=Math.floor(Math.random()*20)+1
+t.onclick=()=>{
+ let v=+p.value
+ r.textContent=v>s?'Muito alto':v<s?'Muito baixo':'Acertou'
+}
+</script>
+</body>
+</html>

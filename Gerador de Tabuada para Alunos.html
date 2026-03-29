@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="n"><button id="g">Gerar</button>
+<ul id="u"></ul>
+<script>
+g.onclick=()=>{
+ u.innerHTML=''
+ for(let i=1;i<=10;i++){
+ let li=document.createElement('li')
+ li.textContent=`${n.value} x ${i} = ${n.value*i}`
+ u.appendChild(li)
+ }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+<form id="f">
+<input id="n"><p id="e1"></p>
+<input id="em"><p id="e2"></p>
+<input id="id"><p id="e3"></p>
+<input id="s1"><p id="e4"></p>
+<input id="s2"><p id="e5"></p>
+<button>Enviar</button>
+</form>
+<p id="ok"></p>
+<script>
+f.onsubmit=e=>{
+ e.preventDefault()
+ let v=true
+ if(!n.value){e1.textContent='Obrigatório';v=false}
+ if(!em.value.includes('@')){e2.textContent='Email inválido';v=false}
+ if(id.value<18){e3.textContent='Menor';v=false}
+ if(s1.value.length<8){e4.textContent='Mín 8';v=false}
+ if(s1.value!==s2.value){e5.textContent='Diferentes';v=false}
+ if(v){ok.textContent='Sucesso';f.reset()}
+}
+</script>
+</body>
+</html>

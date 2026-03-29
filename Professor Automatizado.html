@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="n1"><input id="n2"><button id="m">Calcular</button>
+<p id="r"></p>
+<script>
+m.onclick=()=>{
+ let x=(+n1.value + +n2.value)/2
+ r.textContent=x>=7?'Aprovado':x>=5?'Recuperação':'Reprovado'
+ r.style.color=x>=7?'green':x>=5?'orange':'red'
+}
+</script>
+</body>
+</html>

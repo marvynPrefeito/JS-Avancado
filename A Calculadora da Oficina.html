@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="a"><input id="b"><select id="o"><option>+</option><option>-</option><option>*</option><option>/</option></select>
+<button id="c">Calcular</button>
+<p id="r"></p>
+<script>
+function f(a,b,o){return o==='+'?a+b:o==='-'?a-b:o==='*'?a*b:a/b}
+c.onclick=()=>r.textContent=f(+a.value,+b.value,o.value)
+</script>
+</body>
+</html>

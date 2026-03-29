@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="i"><button id="b">Verificar</button>
+<p id="r"></p>
+<script>
+b.onclick=()=>{
+ let v=+i.value
+ r.textContent=v>=18?'Entrada permitida':'Entrada proibida'
+ r.style.color=v>=18?'green':'red'
+}
+</script>
+</body>
+</html>
